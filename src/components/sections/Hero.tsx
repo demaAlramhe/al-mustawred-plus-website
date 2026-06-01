@@ -29,8 +29,8 @@ export function Hero() {
 
       <div className="container-site relative z-10 py-28 sm:py-32 lg:py-36">
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
-          <div className="lg:col-span-7">
-            <div className="opacity-0-start animate-fade-up hero-stagger-1">
+          <div className="text-center lg:col-span-7 lg:text-start">
+            <div className="opacity-0-start animate-fade-up hero-stagger-1 flex justify-center lg:justify-start">
               <span className="inline-flex items-center gap-2 rounded-full border border-gold/35 bg-gold/10 px-4 py-2 text-xs font-semibold tracking-wider text-gold backdrop-blur-md sm:text-sm">
                 <span className="h-1.5 w-1.5 rounded-full bg-gold animate-pulse" />
                 المستورد+
@@ -44,15 +44,15 @@ export function Hero() {
               </span>
             </h1>
 
-            <p className="opacity-0-start animate-fade-up hero-stagger-3 mt-6 max-w-xl text-base leading-relaxed text-cream/85 sm:text-lg lg:text-xl">
+            <p className="opacity-0-start animate-fade-up hero-stagger-3 mx-auto mt-6 max-w-xl text-base leading-relaxed text-cream/85 sm:text-lg lg:mx-0 lg:text-xl">
               {t.hero.subtitle}
             </p>
 
-            <p className="opacity-0-start animate-fade-up hero-stagger-4 mt-4 text-sm text-cream/55 sm:text-base">
+            <p className="opacity-0-start animate-fade-up hero-stagger-4 mx-auto mt-4 max-w-xl text-sm text-cream/55 sm:text-base lg:mx-0">
               {t.hero.note}
             </p>
 
-            <div className="opacity-0-start animate-fade-up hero-stagger-5 mt-8 flex justify-center sm:justify-start">
+            <div className="opacity-0-start animate-fade-up hero-stagger-5 mt-8 flex justify-center lg:justify-start">
               <WhatsAppButton variant="outline" size="lg" className="min-w-[220px]">
                 {t.hero.ctaQuote}
               </WhatsAppButton>
